@@ -61,13 +61,13 @@ The target population consists of Addis Ababa University students who have used 
 
 ## 5. Group Members and Responsibilities
 
-| No. | Member Name | 
+| No. | Group Member | Main Responsibility |
 |---|---|---|
-| 1 | [Beza Yonas] |
-| 2 | [Bontu Berhamemeskel] |
-| 3 | [Gelila Yonas] |
-| 4 | [Lina Ketemaw] |
-| 5 | [Newal Abduleletif] |
+| 1 | Newal Abduleletif | Research Coordination and Design |
+| 2 | Lina Ketemaw | Research Instrument Development and Pilot Testing |
+| 3 | Beza  Yonas | Data Collection and Participant Coordination |
+| 4 | Bontu Berhanemeskel | Data Management and Analysis |
+| 5 | Gelila Yohannes | Documentation, Reporting and Presentation |
 
 ## 6. Repository Structure
 
